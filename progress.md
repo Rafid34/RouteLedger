@@ -80,6 +80,7 @@ Keep the handoff and checkboxes current. Append one entry per verified change or
 | 2026-12-30 | Lead · Local metadata cleanup | DONE | Removed vendor references from app/providers.py and docs/architecture.md. Scanned project files and live /docs, /redoc and /openapi.json. Full suite passed (55), including the offline SDK test. Restarted the loopback mock gateway and verified readiness. | Open /docs to use the running gateway. |
 | 2026-12-30 | Lead · Repository publication | DONE | Pushed the project to the private Rafid34/RouteLedger repository on main. Verified remote project commit f531fd4 against local HEAD. Full suite passed (55). | Open the GitHub README and follow the quick start. |
 | 2026-12-30 | Lead · Repository visibility | DONE | Set Rafid34/RouteLedger to public and verified anonymous access to the README on main. | Open the public README for the demo quick start. |
+| 2026-12-30 | Lead - README edit | DONE | Removed the final license recommendation section and verified the README ends with the deployment guidance. | Use the README quick start for the demo. |
 
 Copy this row to the end of the table for the next update.
 

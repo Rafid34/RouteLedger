@@ -167,7 +167,3 @@ The router used 74.39% less simulated spend than premium across the same 12 comp
 - **Phases 16-17.** Measure quality, cost and latency under load. Publish methodology, raw results, limitations and a reproducible demo.
 
 A real rollout would require TLS, managed credentials, external access controls, tested shared accounting, backups and rollback. Scale stateless containers behind a load balancer with bounded provider concurrency. Run migrations separately. Read the [deployment conditions](docs/architecture.md#what-must-be-true-before-real-traffic) before considering external use.
-
-## License recommendation
-
-MIT is a straightforward option for an educational repository. The author should choose and add the license text before public distribution. This starter does not grant a license on the author's behalf.
