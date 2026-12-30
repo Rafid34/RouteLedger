@@ -5,6 +5,11 @@
 ## Relationships
 
 ```mermaid
+---
+config:
+  theme: dark
+  fontFamily: '"Times New Roman", Times, serif'
+---
 erDiagram
     USERS ||--o{ APPLICATIONS : owns
     APPLICATIONS ||--o{ API_KEYS : grants

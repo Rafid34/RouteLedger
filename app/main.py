@@ -16,6 +16,7 @@ from prometheus_client import CONTENT_TYPE_LATEST, generate_latest
 from pydantic import TypeAdapter
 
 from app.contracts import ChatRequest
+from app.docs import install_docs
 from app.ledger import Ledger
 from app.metrics import Metrics
 from app.providers import LiteLLMMock, Provider, UnbilledRejection
@@ -65,7 +66,10 @@ async def lifespan(app: FastAPI):
 
 
 def create_app(provider: Provider | None = None) -> FastAPI:
-    gateway = FastAPI(title="RouteLedger local lab", lifespan=lifespan)
+    gateway = FastAPI(
+        title="RouteLedger local lab", lifespan=lifespan, docs_url=None, redoc_url=None
+    )
+    install_docs(gateway)
     gateway.state.ready = False
     gateway.state.provider = provider
     metrics = Metrics()
