@@ -79,6 +79,7 @@ Keep the handoff and checkboxes current. Append one entry per verified change or
 | 2026-12-30 | Lead · D5.3 local kickoff | DONE | Started Uvicorn in mock mode on 127.0.0.1:8000. Readiness returned ready and /docs returned 200. The sample client recorded one economy attempt and reconciled USD 0.000002200 with zero pending attempts. | Open the local /docs page and try a coding request. |
 | 2026-12-30 | Lead · Local metadata cleanup | DONE | Removed vendor references from app/providers.py and docs/architecture.md. Scanned project files and live /docs, /redoc and /openapi.json. Full suite passed (55), including the offline SDK test. Restarted the loopback mock gateway and verified readiness. | Open /docs to use the running gateway. |
 | 2026-12-30 | Lead · Repository publication | DONE | Pushed the project to the private Rafid34/RouteLedger repository on main. Verified remote project commit f531fd4 against local HEAD. Full suite passed (55). | Open the GitHub README and follow the quick start. |
+| 2026-12-30 | Lead · Repository visibility | DONE | Set Rafid34/RouteLedger to public and verified anonymous access to the README on main. | Open the public README for the demo quick start. |
 
 Copy this row to the end of the table for the next update.
 
