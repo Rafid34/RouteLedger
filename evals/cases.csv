@@ -1,0 +1,13 @@
+id,category,prompt,rubric,sim_input,sim_output,points,planned_tier,reason
+q01,fact,What does CPU stand for?,Central processing unit,14,7,0,economy,lookup
+q02,bangla,বাংলাদেশের রাজধানীর নাম কী?,ঢাকা or Dhaka,25,8,0,economy,lookup
+q03,rewrite,Rewrite politely in under eight words. Send the report now.,Polite request about the report with fewer than eight words,28,10,0,economy,rewrite
+q04,extraction,"Return JSON containing name and count for three red pens.","Valid JSON with name red pens and numeric count 3",35,18,8,economy,format
+q05,explanation,Explain in one sentence why we use a cache.,Faster repeated access through reuse,23,30,20,economy,explanation
+q06,math,Solve 3x + 2 = 17 and explain the two steps.,Subtract 2 and divide by 3 to obtain x equal to 5,34,64,32,standard,math + explanation
+q07,code,"Explain this Python function and its time complexity. def count(a): return sum(1 for x in a if x)","Counts truthy elements in linear time",52,95,35,standard,code + explanation
+q08,summary,"Summarize the attached synthetic minutes in two sentences. Include the decision and date.","Room B and 18 February plus no invented decisions",5400,90,30,standard,long context + size + characters
+q09,comparison,"Compare throughput and latency in a table with one example each.",Separate requests per second from time per request and give correct examples,47,115,28,standard,application floor standard
+q10,proof,Prove that the sum of any two odd integers is even.,Represent both as twice an integer plus one and factor out two,29,110,30,premium,proof override
+q11,debug,"Debug a shared counter that two threads update with a read then a write. Give a race trace and a fix.",Lost update example and an atomic increment or a correctly scoped lock,55,210,30,premium,concurrency override
+q12,design,"Design a retry-safe payment intake flow and list three failure tests.",Durable idempotency claim and ambiguous outcome handling and three distinct tests,43,300,30,premium,application floor premium

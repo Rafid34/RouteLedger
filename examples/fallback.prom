@@ -1,0 +1,36 @@
+# HELP routeledger_requests_total Chat POST responses by HTTP status.
+# TYPE routeledger_requests_total counter
+routeledger_requests_total{status="200"} 1.0
+# HELP routeledger_attempts_total Provider dispatches.
+# TYPE routeledger_attempts_total counter
+routeledger_attempts_total{tier="standard"} 1.0
+routeledger_attempts_total{tier="premium"} 1.0
+# HELP routeledger_fallbacks_total Second provider dispatches.
+# TYPE routeledger_fallbacks_total counter
+routeledger_fallbacks_total 1.0
+# HELP routeledger_tokens_total Settled simulated tokens.
+# TYPE routeledger_tokens_total counter
+routeledger_tokens_total{direction="input"} 8.0
+routeledger_tokens_total{direction="output"} 1.0
+# HELP routeledger_cost_nano_usd_total Settled simulated cost in nano-USD.
+# TYPE routeledger_cost_nano_usd_total counter
+routeledger_cost_nano_usd_total 44000.0
+# HELP routeledger_chat_duration_seconds Local chat response latency.
+# TYPE routeledger_chat_duration_seconds histogram
+routeledger_chat_duration_seconds_bucket{le="0.005"} 0.0
+routeledger_chat_duration_seconds_bucket{le="0.01"} 0.0
+routeledger_chat_duration_seconds_bucket{le="0.025"} 1.0
+routeledger_chat_duration_seconds_bucket{le="0.05"} 1.0
+routeledger_chat_duration_seconds_bucket{le="0.075"} 1.0
+routeledger_chat_duration_seconds_bucket{le="0.1"} 1.0
+routeledger_chat_duration_seconds_bucket{le="0.25"} 1.0
+routeledger_chat_duration_seconds_bucket{le="0.5"} 1.0
+routeledger_chat_duration_seconds_bucket{le="0.75"} 1.0
+routeledger_chat_duration_seconds_bucket{le="1.0"} 1.0
+routeledger_chat_duration_seconds_bucket{le="2.5"} 1.0
+routeledger_chat_duration_seconds_bucket{le="5.0"} 1.0
+routeledger_chat_duration_seconds_bucket{le="7.5"} 1.0
+routeledger_chat_duration_seconds_bucket{le="10.0"} 1.0
+routeledger_chat_duration_seconds_bucket{le="+Inf"} 1.0
+routeledger_chat_duration_seconds_count 1.0
+routeledger_chat_duration_seconds_sum 0.022565199999007746
